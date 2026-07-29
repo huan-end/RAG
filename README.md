@@ -2,7 +2,7 @@
 PDF与DOC文档按照章节结构切分（overlap不同），txt按照段落切分；
 
 RAG构建工具（增量更新）：
-编码与召回工具使用本地预下载的text2vec-base-chinese与mmarco-mMiniLMv2-L12-H384-v1（Cross-Encoder）
+编码与重排工具使用本地预下载的text2vec-base-chinese与mmarco-mMiniLMv2-L12-H384-v1（Cross-Encoder）
 
 大语言模型：deepseek-v4-flash
 
